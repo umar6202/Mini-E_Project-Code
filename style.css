@@ -1,0 +1,33 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root{
+    --BG_primary_color: #103d36; /* Green Shade */
+    --BG_secondary_color: #e9c690; /* Beige Shade */
+    --White_text_color: white; 
+}
+body {
+    background-color: #ffffff;
+}
+
+header p{
+    background-color: var(--BG_primary_color);
+    color: var(--White_text_color);
+    text-align: center;
+    font-weight: bold;
+    padding: 10px 5px; /*top,bottom 15px left,right 10px */
+
+}
+
+/* Header Styling */
+.header-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    text-align: center;
+}
+
