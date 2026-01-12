@@ -20,14 +20,11 @@ header p{
     text-align: center;
     font-weight: bold;
     padding: 10px 5px; /*top,bottom 15px left,right 10px */
-
 }
 
-/* Header Styling */
 .header-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: auto;
     text-align: center;
 }
-
