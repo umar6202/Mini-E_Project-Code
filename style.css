@@ -3,21 +3,28 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
 
+/* Varaibles */
 :root{
     --BG_primary_color: #103d36; /* Green Shade */
     --BG_secondary_color: #e9c690; /* Beige Shade */
+    --BG_third_color: #FFFADC; /* yellow-Beige Shade */
     --White_text_color: white; 
 }
 
+body{
+    background-color: var(--BG_third_color);
+}
+
+/* Header */
 .banner{
     background-color: var(--BG_primary_color);
     color: var(--White_text_color);
     text-align: center;
     font-weight: bold;
-    padding: 10px 5px; /*top,bottom 15px left,right 10px */
+    padding: 10px 5px; /*top,bottom 10px left,right 5px */
 } 
 
 .header-container{
@@ -26,6 +33,7 @@
     align-items: center;
     padding: 20px 2%; /*top,bottom 0px left,right 2% of screen*/
     position: relative;
+    background-color: var(--White_text_color);
 }
 
 .phone{
@@ -36,55 +44,51 @@
     padding: 10px;
     font-weight: bold;
     cursor: pointer;
-
 }
-
 
 .phone i{
     margin-right: 10px;
 }
 
 .logo{
-    width: 120px;
+    width: 110px;
     position: absolute;
-    left: 50%;
+    left: 50%; /* moves logo to the center */
     top: 0%;
+    transform: translateX(-50%) /*moves it left by 50% of its own width, now it left from center of logo*/ 
 }
 
 .cart{
     color: var(--BG_primary_color);
-    font-size: 1.5rem; /*24px, 1 rem= 16px*/
+    font-size: 1.5rem; /*24px = 1.5rem, 1 rem= 16px*/
+    cursor: pointer;
 }
 
-/* 
-
-
-
-
-
-
+/* heromaster */
 #Home img{
     width: 100vw;
-    height: auto;
+    height: auto;  
     display: block;
 }
+
+/* narbar */
 nav{
     background-color: var(--BG_primary_color);
     white-space: nowrap;
+    overflow-x: auto;
 }
 
 nav::-webkit-scrollbar {
-    display: none; /* Hides scrollbar on Chrome/Safari */
+  height: 0; /* hide the Scroll-bar, use drag, arrow keys, to move navbar */
 }
 
 nav ul{
     display: flex;
     justify-content:space-around;
     gap: 25px;
-    padding: 15px 20px;
+    padding: 20px;
     list-style-type: none;
 }
-
 
 nav ul li a{
     text-decoration: none;
@@ -92,14 +96,13 @@ nav ul li a{
     font-weight: bolder;
     padding: 10px;
     border-radius: 10px;
-    transition: 0.5s;
+    transition: 0.5s; /* when you hover back from li element, transition show*/  
 }
 
 nav ul li a:hover{
     transition: 0.5s;
     background: var(--BG_secondary_color);
     color: var(--BG_primary_color);
+    position: sticky;
 }
-
-
 
