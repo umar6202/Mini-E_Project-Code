@@ -105,4 +105,15 @@ nav ul li a:hover{
     color: var(--BG_primary_color);
     position: sticky;
 }
-
+.search_box{
+    display: flex;
+    justify-content: center;
+}
+.searchbar{
+    border: 1px solid black;
+    height: 50px;
+    border-radius: 25px;
+    background-color: var(--White_text_color);
+    width: 80%;
+    box-sizing: border-box;
+}
