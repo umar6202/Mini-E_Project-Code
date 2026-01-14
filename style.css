@@ -93,7 +93,7 @@ nav ul{
 nav ul li a{
     text-decoration: none;
     color: white;
-    font-weight: bolder;
+    font-weight: 500 ;
     padding: 10px;
     border-radius: 10px;
     transition: 0.5s; /* when you hover back from li element, transition show*/  
@@ -105,15 +105,148 @@ nav ul li a:hover{
     color: var(--BG_primary_color);
     position: sticky;
 }
-.search_box{
+
+.search_menu_box{
     display: flex;
+    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    padding: 30px;
+    gap: 25px; /* Space between search and discount */
 }
+
 .searchbar{
-    border: 1px solid black;
+    border: 1px solid var(--BG_primary_color);
     height: 50px;
     border-radius: 25px;
     background-color: var(--White_text_color);
-    width: 80%;
+    width: 85%;
     box-sizing: border-box;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#search-input{
+    width: 85%;
+    height: 100%;
+    border-style: none;
+    outline: none; /* Removes blue border on click */
+    font-size: 1.1rem;
+    color: var(--BG_primary_color);
+    background: transparent;
+}
+
+.searchbar i{
+    color: var(--White_text_color);
+    background-color: var(--BG_primary_color);
+    border-radius: 50%;
+    padding: 7px;
+    cursor: pointer;
+}
+
+.discount_div{
+    background-color: #f1f1f1;
+    width: 85%;
+    padding: 10px 20px;
+    box-sizing: border-box;
+}
+
+.flat{
+    font-weight: 500; 
+    /* Normal  No Bold*/
+    margin-bottom: 5px;
+}
+
+.yellow-circle{
+    background: #fffb00;
+    padding: 2px;
+    margin: 0px 10px;
+    border-radius: 100%;
+    font-weight: 600;
+    font-size: 2.5rem;
+}
+
+.upto{
+    color: gray;
+    letter-spacing: 1px;
+}
+
+#Appetizer{
+    padding: 40px 5%;
+}
+
+.section_header{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    padding: 20px;
+    margin-bottom: 40px;
+    overflow: hidden;
+}
+
+.section_header img{
+    border-radius: 5px;
+}
+
+.menu_grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.menu_card{
+    border-radius: 15px;
+    background-color: var(--White_text_color);
+    text-align: center;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.menu_card img{
+    width: 100%;
+    object-fit: cover;
+}
+
+.card_content {
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.item_desc{
+    color: gray;
+}
+
+.price{
+    background-color: var(--BG_secondary_color);
+    border-radius: 5px;
+    color: var(--BG_primary_color);
+}
+
+.old_price{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.add_btn {
+    background-color: var(--BG_primary_color);
+    color: white;
+    border: none;
+    padding: 8px 30px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 80%;
+    transition: transform 0.2s;
+}
+
+.add_btn:hover {
+    transform: scale(1.05);
 }
