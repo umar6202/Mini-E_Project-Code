@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,28 +8,29 @@
     <!-- FontAwesome Link -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <!-- poppin Font-Style  -->
-     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
         <p class="banner">Now Delivering Across Karachi!</p>
 
         <div class="header-container">
-            
-                <a class="phone"href="/"><i class="fa-solid fa-phone"></i>0332-6772233</a>   
-            
-                <img class="logo" src="Boss Logo.png" alt="Boss Cafe Logo">       
-            
-                <i class="cart fa-solid fa-cart-shopping"></i>
+
+            <a class="phone" href="/"><i class="fa-solid fa-phone"></i>0332-6772233</a>
+
+            <img class="logo" src="Boss Logo.png" alt="Boss Cafe Logo">
+
+            <i class="cart fa-solid fa-cart-shopping"></i>
         </div>
     </header>
 
-    <section id="Home">
+    <main id="Home">
         <img src="HeroMaster-Pic.webp" alt="heromaster">
-    </section>
+    </main>
 
     <nav>
         <ul>
@@ -56,8 +58,8 @@
         </ul>
     </nav>
 
-    <section id="Appetizer">
-        <div class="search_menu_box">
+    <main id="main">
+        <section class="search_menu_box">
             <div class="searchbar">
                 <input id="search-input" type="text" name="searchbar" placeholder="Search for item by title...">
                 <i class="fa-solid fa-arrow-right"></i>
@@ -73,34 +75,214 @@
                 </div>
             </div>
 
-        </div>
-    </section>
+            <header class="section_header">
+                <img src="Appetizer.png" alt="Appetizer Banner">
+            </header>
 
-    <section id="Appetizer">
-        <header class="section_header">
-            <img src="Appetizer.png" alt="Appetizer">
-        </header>
-
-        <div class="menu_grid">
-            <article class="menu_card">
-                <figure>
+            <section class="menu_grid">
+                <article class="menu_card">
                     <img src="Chicken Nuggest.webp" alt="Chicken Nuggest">
-                </figure>
 
-                <div class="card_content">
-                    <h3>Chicken Nuggets 5 Pcs</h3>
-                    <p class="item_desc">Crispy, bite-sized chicken, fried or baked 250-350 kcal</p>
+                    <div class="card_content">
+                        <h4>Chicken Nuggets 5 Pcs</h4>
+                        <p class="item_desc">Crispy, bite-sized chicken, fried or baked 250-350 kcal</p>
 
-                    <div class="price">
-                        <span class="old_price">Rs. 600</span>
-                        <span class="new_price">Rs. 510</span>
+                        <div class="price">
+                            <span class="old_price">Rs. 649</span>
+                            <span class="new_price">Rs. 519</span>
+                        </div>
+
+                        <button class="add_btn">ADD</button>
                     </div>
+                </article>
+       
 
-                    <button class="add_btn">ADD</button>
-                </div>
-            </article>
-        </div>
-    </section>
+        
+                <article class="menu_card">
+                    <img src="Wings.webp" alt="Wings">
+
+                    <div class="card_content">
+                        <h4>Wings 5 Pcs</h4>
+                        <p class="item_desc">Crispy chicken wings, served in a delicious sauce and fries</p>
+
+                        <div class="price">
+                            <span class="old_price">Rs. 649</span>
+                            <span class="new_price">Rs. 519</span>
+                        </div>
+
+                        <button class="add_btn">ADD</button>
+                    </div>
+                </article>
+
+
+          
+                <article class="menu_card">
+                    <img src="Peri Bites.webp" alt="Peri Bites">
+
+                    <div class="card_content">
+                        <h4>Peri Bites</h4>
+                        <p class="item_desc">Stuffed with cheese and fried to  perfection. Serves with sauce and fries.</p>
+
+                        <div class="price">
+                            <span class="old_price">Rs. 649</span>
+                            <span class="new_price">Rs. 519</span>
+                        </div>
+
+                        <button class="add_btn">ADD</button>
+                    </div>
+                </article>
+            
+
+            
+                <article class="menu_card">
+                    <img src="Hot & Sour Soup.webp" alt="Hot & Sour Soup">
+
+                    <div class="card_content">
+                        <h4>Hot & Sour Soup</h4>
+                        <p class="item_desc">A zesty and spicy soup with perfect balance of flavors (150-200 kcal per serving)</p>
+
+                        <div class="price">
+                            <span class="old_price">Rs. 399</span>
+                            <span class="new_price">Rs. 319</span>
+                        </div>
+
+                        <button class="add_btn">ADD</button>
+                    </div>
+                </article>
+     
+
+          
+                <article class="menu_card">
+                    <img src="Chicken Corn Soup.webp" alt="Chicken Corn Soup">
+
+                    <div class="card_content">
+                        <h4>Chicken Corn Soup</h4>
+                        <p class="item_desc">A warm and comforting chicken soup with corn kernels( 180-220 kcal per serving)</p>
+
+                        <div class="price">
+                            <span class="old_price">Rs. 399</span>
+                            <span class="new_price">Rs. 319</span>
+                        </div>
+
+                        <button class="add_btn">ADD</button>
+                    </div>
+                </article>
+        
+
+            
+                <article class="menu_card">
+                    <img src="Loaded Fries Large.webp" alt="Loaded Fries Large">
+
+                    <div class="card_content">
+                        <h4>Loaded Fries Large</h4>
+                        <p class="item_desc">A larger portion of fries loaded with cheese, sauces, and toppings(900-1,000 kcal per serving)</p>
+
+                        <div class="price">
+                            <span class="old_price">Rs. 699</span>
+                            <span class="new_price">Rs. 559</span>
+                        </div>
+
+                        <button class="add_btn">ADD</button>
+                    </div>
+                </article>
+      
+
+
+           
+                <article class="menu_card">
+                    <img src="Dhaka Chicken.webp" alt="Dhaka Chicken">
+
+                    <div class="card_content">
+                        <h4>Dhaka Chicken</h4>
+                        <p class="item_desc">Spicy and savory chicken cooked in a rich, flavorful Dhaka-style sauce(400-500 kcal per serving)</p>
+
+                        <div class="price">
+                            <span class="old_price">Rs. 749</span>
+                            <span class="new_price">Rs. 599</span>
+                        </div>
+
+                        <button class="add_btn">ADD</button>
+                    </div>
+                </article>
+         
+
+
+           
+                <article class="menu_card">
+                    <img src="Food_icon.webp" alt="Beef Roll">
+
+                    <div class="card_content">
+                        <h4>Beef Roll</h4>
+                        <p class="item_desc">Tender beef wrapped in a soft roll with flavorful spices(250-300 kcal per serving)</p>
+
+                        <div class="price">
+                            <span class="old_price">Rs. 349</span>
+                            <span class="new_price">Rs. 279</span>
+                        </div>
+
+                        <button class="add_btn">ADD</button>
+                    </div>
+                </article>
+        
+
+
+            
+                <article class="menu_card">
+                    <img src="Food_icon.webp" alt="Chicken Roll">
+
+                    <div class="card_content">
+                        <h4>Chicken Roll</h4>
+                        <p class="item_desc">A classic chicken roll with tender chicken and savory fillings (220-270 kcal per serving)</p>
+
+                        <div class="price">
+                            <span class="old_price">Rs. 299</span>
+                            <span class="new_price">Rs. 239</span>
+                        </div>
+
+                        <button class="add_btn">ADD</button>
+                    </div>
+                </article>
+         
+
+            
+                <article class="menu_card">
+                    <img src="Dynamite Chicken 8 Pcs.webp" alt="Dynamite Chicken 8 Pcs">
+
+                    <div class="card_content">
+                        <h4>Dynamite Chicken 8 Pcs</h4>
+                        <p class="item_desc">Spicy and crispy chicken bites with a bold flavor punch (450-500 kcal per serving )</p>
+
+                        <div class="price">
+                            <span class="old_price">Rs. 649</span>
+                            <span class="new_price">Rs. 519</span>
+                        </div>
+
+                        <button class="add_btn">ADD</button>
+                    </div>
+                </article>
+           
+
+            
+                <article class="menu_card">
+                    <img src="Fries.webp" alt="Fries">
+
+                    <div class="card_content">
+                        <h4>Fries</h4>
+                        <p class="item_desc">Crispy fries served plain or with a flavorful masala.</p>
+
+                        <div class="price">
+                            <span class="old_price">Rs. 449</span>
+                            <span class="new_price">Rs. 359</span>
+                        </div>
+
+                        <button class="add_btn">ADD</button>
+                    </div>
+                </article>
+            
+
+        </section>
+        
+    </main>
 
 </body>
 </html>
