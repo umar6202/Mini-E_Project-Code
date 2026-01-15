@@ -66,13 +66,17 @@ body{
 
 /* heromaster */
 #Home img{
-    width: 100vw;
+    width: 100%;
+    max-width: 100vw;
     height: auto;  
     display: block;
 }
 
 /* narbar */
 nav{
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Ensures it stays above the food cards */
     background-color: var(--BG_primary_color);
     white-space: nowrap;
     overflow-x: auto;
@@ -107,11 +111,13 @@ nav ul li a:hover{
 }
 
 .search_menu_box{
+    max-width: 1200px; /* Limits width so it doesn't stretch too far */
+    margin: 0 auto;    /* Centers everything horizontally */
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 30px;
+    padding: 20px;
     gap: 25px; /* Space between search and discount */
 }
 
@@ -120,7 +126,7 @@ nav ul li a:hover{
     height: 50px;
     border-radius: 25px;
     background-color: var(--White_text_color);
-    width: 85%;
+    width: 100%;
     box-sizing: border-box;
     padding: 10px;
     display: flex;
@@ -147,7 +153,7 @@ nav ul li a:hover{
 
 .discount_div{
     background-color: #f1f1f1;
-    width: 85%;
+    width: 100%;
     padding: 10px 20px;
     box-sizing: border-box;
 }
@@ -172,43 +178,56 @@ nav ul li a:hover{
     letter-spacing: 1px;
 }
 
-#Appetizer{
-    padding: 40px 5%;
-}
-
 .section_header{
-    display: flex;
-    justify-content: center;
-    position: relative;
-    padding: 20px;
-    margin-bottom: 40px;
-    overflow: hidden;
+    width: 100%;
+    height: auto;  
 }
 
 .section_header img{
-    border-radius: 5px;
+    width: 100%;
+    border-radius: 10px;
 }
 
 .menu_grid{
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 25px;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+@media screen and (max-width: 768px) {
+    .menu_grid {
+        grid-template-columns: repeat(2, 1fr); /* Two columns for low width */
+  }
+}
+
+@media screen and (max-width: 480px) {
+    .menu_grid {
+      grid-template-columns: repeat(1, 1fr);
+    }
 }
 
 .menu_card{
-    border-radius: 15px;
     background-color: var(--White_text_color);
-    text-align: center;
-    padding-bottom: 20px;
+    border-radius: 15px;
     display: flex;
     flex-direction: column;
-    height: 100%;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
     overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth animation over 0.5 seconds */
+}
+
+.menu_card:hover {
+    border: 2px solid var(--BG_primary_color);
+    transform: scale(1.1);    
 }
 
 .menu_card img{
     width: 100%;
+    aspect-ratio: 1/1; /* Keeps images perfectly square */
     object-fit: cover;
 }
 
@@ -217,7 +236,10 @@ nav ul li a:hover{
     flex-grow: 1;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    justify-content: space-between;
+    align-items: center; /* Centers the title, desc, price, and button */
+    text-align: center;
+    gap: 10px;
 }
 
 .item_desc{
@@ -225,9 +247,14 @@ nav ul li a:hover{
 }
 
 .price{
+    margin: 30px auto 0 auto; /* Centers the bar and gives it breathing room */
     background-color: var(--BG_secondary_color);
-    border-radius: 5px;
+    border-radius: 20px;
     color: var(--BG_primary_color);
+    font-weight: bold;
+    display: inline;
+    padding: 0px 5px;
+    font-size: 0.9rem;
 }
 
 .old_price{
@@ -239,11 +266,11 @@ nav ul li a:hover{
     background-color: var(--BG_primary_color);
     color: white;
     border: none;
-    padding: 8px 30px;
     border-radius: 20px;
+    padding: 10px;
     font-weight: bold;
+    width: 50%;
     cursor: pointer;
-    width: 80%;
     transition: transform 0.2s;
 }
 
