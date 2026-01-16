@@ -193,7 +193,7 @@ nav ul li a:hover{
     grid-template-columns: repeat(4, 1fr);
     gap: 25px;
     width: 100%;
-    padding: 20px;
+    padding: 20px 0; 
     box-sizing: border-box;
 }
 
@@ -222,7 +222,8 @@ nav ul li a:hover{
 
 .menu_card:hover {
     border: 2px solid var(--BG_primary_color);
-    transform: scale(1.1);    
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
 }
 
 .menu_card img{
@@ -233,10 +234,10 @@ nav ul li a:hover{
 
 .card_content {
     padding: 15px;
-    flex-grow: 1;
+    flex-grow: 1; /* This makes the card fill the height of the grid row */
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    /* justify-content: space-between; */
     align-items: center; /* Centers the title, desc, price, and button */
     text-align: center;
     gap: 10px;
@@ -244,15 +245,21 @@ nav ul li a:hover{
 
 .item_desc{
     color: gray;
+    font-size: 0.85rem;
+    margin-bottom: auto; /* IMPORTANT: This pushes everything below it to the bottom */
+    min-height: 80px; /* Optional: Sets a baseline height for descriptions */
+    display: flex;
+    align-items: center; /* Centers short text vertically within that 80px */
 }
 
 .price{
-    margin: 30px auto 0 auto; /* Centers the bar and gives it breathing room */
+    margin: 20px 0 10px 0;; /* Centers the bar and gives it breathing room */
     background-color: var(--BG_secondary_color);
     border-radius: 20px;
     color: var(--BG_primary_color);
     font-weight: bold;
-    display: inline;
+    display: inline-block;
+    width: fit-content;
     padding: 0px 5px;
     font-size: 0.9rem;
 }
