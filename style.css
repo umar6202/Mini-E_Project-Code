@@ -215,6 +215,7 @@ nav ul li a:hover{
     display: flex;
     flex-direction: column;
     align-items: center;
+    height: 100%; /* Ensures all cards in a row are same height */
     box-shadow: 0 4px 15px rgba(0,0,0,0.2);
     overflow: hidden;
     transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth animation over 0.5 seconds */
@@ -234,26 +235,43 @@ nav ul li a:hover{
 
 .card_content {
     padding: 15px;
-    flex-grow: 1; /* This makes the card fill the height of the grid row */
+    flex-grow: 1; /* Fills the vertical space */
+    /* This makes the card fill the height of the grid row */
     display: flex;
     flex-direction: column;
-    /* justify-content: space-between; */
-    align-items: center; /* Centers the title, desc, price, and button */
+    /* justify-content: space-evenly; */
+    align-items: center; /* Horizontally Centers the title, desc, price, and button */
     text-align: center;
-    gap: 10px;
+    width: 100%;
+    gap: 15px;
+}
+
+.card_content h4 {
+    font-size: 1.1rem;
+    margin: 0 0 10px 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Limit to 2 lines */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    height: 2.8rem; /* Keeps space reserved even for 1 line */
+    line-height: 1.4rem;
 }
 
 .item_desc{
     color: gray;
     font-size: 0.85rem;
     margin-bottom: auto; /* IMPORTANT: This pushes everything below it to the bottom */
-    min-height: 80px; /* Optional: Sets a baseline height for descriptions */
-    display: flex;
-    align-items: center; /* Centers short text vertically within that 80px */
+    
+    display: -webkit-box;
+    -webkit-line-clamp: 3; /* CHANGED: Allow 3 lines now */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-height: 1.2rem; /* The height of one single line */
+    height: 3.6rem; /* Keeps space reserved even if text is short */
 }
 
 .price{
-    margin: 20px 0 10px 0;; /* Centers the bar and gives it breathing room */
+    margin: 15px 0;; /* Centers the bar and gives it breathing room */
     background-color: var(--BG_secondary_color);
     border-radius: 20px;
     color: var(--BG_primary_color);
@@ -276,7 +294,9 @@ nav ul li a:hover{
     border-radius: 20px;
     padding: 10px;
     font-weight: bold;
-    width: 50%;
+    min-width: 100px;
+    max-width: 100px; /* Ensures it never gets too tiny */
+    flex-shrink: 0; /* Prevents the button from squishing */
     cursor: pointer;
     transition: transform 0.2s;
 }
