@@ -17,6 +17,11 @@
     --White_text_color: white;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px; 
+}
+
 body {
     background-color: var(--BG_third_color);
 }
@@ -90,6 +95,7 @@ nav {
     background-color: var(--BG_primary_color);
     white-space: nowrap;
     overflow-x: auto;
+    padding: 8px;
 }
 
 nav::-webkit-scrollbar {
@@ -100,8 +106,8 @@ nav::-webkit-scrollbar {
 nav ul {
     display: flex;
     justify-content: space-around;
-    gap: 25px;
-    padding: 20px;
+    gap: 30px;
+    padding: 10px;
     list-style-type: none;
 }
 
@@ -109,7 +115,7 @@ nav ul li a {
     text-decoration: none;
     color: white;
     font-weight: 500;
-    padding: 10px;
+    padding: 10px 20px;
     border-radius: 10px;
     transition: 0.5s;
     /* when you hover back from li element, transition show*/
@@ -120,6 +126,13 @@ nav ul li a:hover {
     background: var(--BG_secondary_color);
     color: var(--BG_primary_color);
     position: sticky;
+    font-weight: 500;
+}
+
+nav ul li a.active{
+    background: var(--BG_secondary_color);
+    color: var(--BG_primary_color);
+    font-weight: 500;
 }
 
 .search_menu_box {
@@ -246,94 +259,6 @@ nav ul li a:hover {
 
 }
 
-@media screen and (max-width: 768px) {
-    .menu_card {
-        background-color: var(--White_text_color);
-        border-radius: 15px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        /* height: 485px; */
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-        overflow: hidden;
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-        /* Smooth animation over 0.5 seconds */
-        flex-wrap: wrap;
-    }
-
-    .card_content {
-        padding: 15px;
-        flex-grow: 1;
-        /* Fills the vertical space */
-        /* This makes the card fill the height of the grid row */
-        display: flex;
-        flex-direction: column;
-        /* justify-content: space-evenly; */
-        align-items: center;
-        /* Horizontally Centers the title, desc, price, and button */
-        text-align: center;
-        width: 100%;
-    }
-
-    .card_content h4 {
-        font-size: 0.8rem;
-        margin: 0 0 10px 0;
-        overflow: hidden;
-    }
-
-    .item_desc {
-        color: gray;
-        font-size: 0.85rem;
-        margin-bottom: auto;
-        /* IMPORTANT: This pushes everything below it to the bottom */
-        overflow: hidden;
-    }
-}
-
-@media screen and (max-width: 480px) {
-    .menu_card {
-        background-color: var(--White_text_color);
-        border-radius: 15px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        /* height: 485px; */
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-        /* overflow: hidden; */
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-        /* Smooth animation over 0.5 seconds */
-        flex-wrap: wrap;
-    }
-
-    .card_content {
-        padding: 15px;
-        flex-grow: 1;
-        /* Fills the vertical space */
-        /* This makes the card fill the height of the grid row */
-        display: flex;
-        flex-direction: column;
-        /* justify-content: space-evenly; */
-        align-items: center;
-        /* Horizontally Centers the title, desc, price, and button */
-        text-align: center;
-        width: 100%;
-    }
-
-    .card_content h4 {
-        font-size: 0.8rem;
-        margin: 0 0 10px 0;
-        overflow: hidden;
-    }
-
-    .item_desc {
-        color: gray;
-        font-size: 0.85rem;
-        margin-bottom: auto;
-        /* IMPORTANT: This pushes everything below it to the bottom */
-        overflow: hidden;
-    }
-}
-
 .menu_card:hover {
     border: 2px solid var(--BG_primary_color);
     transform: scale(1.05);
@@ -342,21 +267,16 @@ nav ul li a:hover {
 
 .menu_card img {
     width: 100%;
-    aspect-ratio: 1/1;
-    /* Keeps images perfectly square */
+    aspect-ratio: 1/1;     /* Keeps images perfectly square */
     object-fit: cover;
 }
 
 .card_content {
     padding: 15px;
-    flex-grow: 1;
-    /* Fills the vertical space */
-    /* This makes the card fill the height of the grid row */
+    flex-grow: 1; /* Fills the vertical space */       /* This makes the card fill the height of the grid row */
     display: flex;
-    flex-direction: column;
-    /* justify-content: space-evenly; */
-    align-items: center;
-    /* Horizontally Centers the title, desc, price, and button */
+    flex-direction: column;     /* justify-content: space-evenly; */
+    align-items: center;     /* Horizontally Centers the title, desc, price, and button */
     text-align: center;
     width: 100%;
 }
@@ -365,36 +285,28 @@ nav ul li a:hover {
     font-size: 1.1rem;
     margin: 0 0 10px 0;
     display: -webkit-box;
-    -webkit-line-clamp: 2;
-    /* Limit to 2 lines */
+    -webkit-line-clamp: 2;     /* Limit to 2 lines */
     -webkit-box-orient: vertical;
     overflow: hidden;
-    height: 2.8rem;
-    /* Keeps space reserved even for 1 line */
+    height: 2.8rem;     /* Keeps space reserved even for 1 line */
     line-height: 1.4rem;
 }
 
 .item_desc {
     color: gray;
     font-size: 0.85rem;
-    margin-bottom: auto;
-    /* IMPORTANT: This pushes everything below it to the bottom */
+    margin-bottom: auto;     /* IMPORTANT: This pushes everything below it to the bottom */
 
     display: -webkit-box;
-    -webkit-line-clamp: 3;
-    /* CHANGED: Allow 3 lines now */
+    -webkit-line-clamp: 3;     /* CHANGED: Allow 3 lines now */
     -webkit-box-orient: vertical;
     overflow: hidden;
-    line-height: 1.2rem;
-    /* The height of one single line */
-    height: 3.6rem;
-    /* Keeps space reserved even if text is short */
+    line-height: 1.2rem;     /* The height of one single line */
+    height: 3.6rem;     /* Keeps space reserved even if text is short */
 }
 
 .price {
-    margin: 15px 0;
-    ;
-    /* Centers the bar and gives it breathing room */
+    margin: 15px 0;     /* Centers the bar and gives it breathing room */
     background-color: var(--BG_secondary_color);
     border-radius: 20px;
     color: var(--BG_primary_color);
@@ -418,10 +330,8 @@ nav ul li a:hover {
     padding: 10px;
     font-weight: bold;
     min-width: 100px;
-    max-width: 100px;
-    /* Ensures it never gets too tiny */
-    flex-shrink: 0;
-    /* Prevents the button from squishing */
+    max-width: 100px;     /* Ensures it never gets too tiny */
+    flex-shrink: 0;     /* Prevents the button from squishing */
     cursor: pointer;
     transition: transform 0.2s;
 }
@@ -451,8 +361,7 @@ nav ul li a:hover {
 /* Same As searchbar */
 .aboutcontent {
     background-color: var(--White_text_color);
-    max-width: 1200px;
-    /* Limits width so it doesn't stretch too far */
+    max-width: 1200px;     /* Limits width so it doesn't stretch too far */
     width: 100%;
     box-sizing: border-box;
     padding: 10px;
