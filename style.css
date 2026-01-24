@@ -18,7 +18,7 @@
 }
 
 html {
-    scroll-behavior: smooth;
+    scroll-behavior: smooth !important;
     scroll-padding-top: 70px; 
 }
 
@@ -27,23 +27,27 @@ body {
 }
 
 /* Header */
+#backToTop{
+    
+}
+
 .banner {
     background-color: var(--BG_primary_color);
     color: var(--White_text_color);
     text-align: center;
     font-weight: bold;
-    padding: 10px 5px;
-    /*top,bottom 10px left,right 5px */
+    font-size: 0.9rem; 
+    padding: 10px 5px;     /*top,bottom 10px left,right 5px */
 }
 
 .header-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 2%;
-    /*top,bottom 0px left,right 2% of screen*/
+    padding: 20px 1.5%;    /*top,bottom 0px left,right 2% of screen*/
     position: relative;
     background-color: var(--White_text_color);
+    font-size: 0.8rem;
 }
 
 .phone {
@@ -51,15 +55,14 @@ body {
     color: white;
     text-decoration: none;
     border-radius: 10px;
-    padding: 10px;
+    padding: 10px 12px;
     font-weight: bold;
     cursor: pointer;
 }
 
 .phone i {
-    margin-right: 10px;
+    margin-right: 5px;
 }
-
 
 .logo {
     width: 110px;
@@ -94,7 +97,7 @@ nav {
     /* Ensures it stays above the food cards */
     background-color: var(--BG_primary_color);
     white-space: nowrap;
-    overflow-x: auto;
+    overflow-x: auto; /* Required for the horizontal scroll in Image-1 */ 
     padding: 8px;
 }
 
@@ -367,6 +370,70 @@ nav ul li a.active{
     padding: 10px;
 }
 
+.aboutcontent h1 {
+    font-size: 3rem;
+    font-weight: lighter;
+}
+
 .aboutcontent p {
     font-size: 14px;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 2%;
+    right: 1.5%;
+     /* Hidden by default */
+    background-color: var(--BG_primary_color);
+    color: var(--White_text_color);
+    border: none;
+    border-radius: 50%;
+    padding: 7px;
+    cursor: pointer;
+    z-index: 2000;
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* display: none; */
+footer{
+    background: #13171a;
+    color: var(--White_text_color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;    
+    padding: 4rem 0;
+    /* min-height: 228px; */
+}
+
+.social_media_icon{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 1.2rem;
+}
+
+.social_media_icon i{
+    cursor: pointer;
+}
+
+.Powered_by{
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #707881;
+}
+
+.Company{
+    font-weight: bold;
+}
+
+footer a{
+    color: white;
 }
