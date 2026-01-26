@@ -27,10 +27,6 @@ body {
 }
 
 /* Header */
-#backToTop{
-    
-}
-
 .banner {
     background-color: var(--BG_primary_color);
     color: var(--White_text_color);
