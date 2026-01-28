@@ -23,7 +23,10 @@ html {
 }
 
 body {
-    background-color: var(--BG_third_color);
+    background-color: var(--BG_third_color) !important;
+}
+p {
+    margin-bottom: 0 !important;
 }
 
 /* Header */
@@ -40,7 +43,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 1.5%;    /*top,bottom 0px left,right 2% of screen*/
+    padding: 15px 1.5%;    /*top,bottom 0px left,right 2% of screen*/
     position: relative;
     background-color: var(--White_text_color);
     font-size: 0.8rem;
@@ -416,8 +419,20 @@ footer{
     font-size: 1.2rem;
 }
 
-.social_media_icon i{
-    cursor: pointer;
+.social_media_icon a {
+    cursor: pointer;   
+    transition: all 0.3s ease; /* Smooth hover transition */
+    text-decoration: none;
+}
+
+/* Hover Effect: Change color and slight upward move */
+.social_media_icon a:hover {
+    color: #44b8ee;
+    transform: translateY(-3px);
+}
+
+footer a {
+    color: white;
 }
 
 .Powered_by{
@@ -430,6 +445,8 @@ footer{
     font-weight: bold;
 }
 
-footer a{
-    color: white;
+/* Ensures the quantity input doesn't show a blue border when clicked */
+.input-group .form-control:focus {
+    box-shadow: none;
+    outline: none;
 }

@@ -48,27 +48,22 @@ function activateNav(id) {
     });
 }
 
-// // Bootstrap Modal
-// var myModal = document.getElementById('myModal')
-// var myInput = document.getElementById('myInput')
+// 5. CLEAR ACTIVE STATE AT THE TOP
+window.addEventListener('scroll', () => {
+    // If we are within 100px of the top of the page
+    if (window.scrollY < 100) {
+        last_active = "";
+        navLinks.forEach(link => link.classList.remove('active'));
+        
+        // Optional: Reset navbar scroll to the beginning
+        navContainer.scrollTo({
+            left: 0,
+            behavior: 'smooth'
+        });
+    }
+});
 
-// myModal.addEventListener('shown.bs.modal', function () {
-//   myInput.focus()
-// })
-
-
-// Function to update modal content when a card is clicked
-// document.querySelectorAll('.card_content, .add_btn').forEach(card => {
-//     card.addEventListener('click', function() {
-//         // You can use 'this' to find the text and price of the specific card clicked
-//         // and update the modalTitle and modalPrice IDs before opening.
-
-//         var myModal = new bootstrap.Modal(document.getElementById('productModal'));
-//         myModal.show();
-//     });
-// });
-
-
+//Modal
 // Initialize the Modal once so we can use .show()
 document.addEventListener('DOMContentLoaded', () => {
     const modalElement = document.getElementById('productModal');
